@@ -59,7 +59,7 @@
     },
     {
       "name": "legacy-killer",
-      "description": "Migração guiada de uma stack de origem para uma arquitetura/stack de destino definida pelo usuário. Oito fases com gates: intake → oráculo do legado observado → documentação As-Is (regras de negócio RN-* rastreáveis) → gate de decisões DEC-* → assessment de portabilidade → plano em ondas → geração de código → verificação contra dois oráculos externos.",
+      "description": "Migração guiada de uma stack de origem para uma arquitetura/stack de destino definida pelo usuário. Intake com gate de arquitetura e inventário → regras de negócio RN-*, legado observado e assessment de portabilidade em paralelo → plano em ondas → geração de código em paralelo → verificação contra dois oráculos externos, por onda e no final. Decisões DEC-* correm numa trilha paralela; /legacy-killer:run conduz tudo.",
       "source": {
         "source": "url",
         "url": "https://github.com/Framework-System/OSKiller.git"
